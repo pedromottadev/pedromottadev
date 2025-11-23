@@ -54,8 +54,8 @@ Combining analytical thinking with strong back-end engineering, I work to delive
 ## Contact
 
 - **Email:** [techpedromotta@gmail.com](mailto:techpedromotta@gmail.com)  
-- **LinkedIn:** [linkedin.com/in/pedro-motta-6481b4245](https://www.linkedin.com/in/pedro-motta-6481b4245/)  
+- **LinkedIn:** [https://www.linkedin.com/in/pedro-motta-6481b4245?utm_source=share_via&utm_content=profile&utm_medium=pp_ios)  
 - **Instagram:** [instagram.com/pmm.dev](https://www.instagram.com/pmm.dev/)
 
 ---
-
+https://www.linkedin.com/in/pedro-motta-6481b4245?utm_source=share_via&utm_content=profile&utm_medium=pp_ios
