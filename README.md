@@ -1,61 +1,117 @@
 # Pedro Motta
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Python" height="40"/> &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" height="40"/> &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" height="40"/>
+  <strong>Software Engineer · Product & Data Systems · Full-Stack Next.js</strong>
 </p>
 
-**Software Developer | Data & Machine Learning | API Engineering**
+<p align="center">
+  I design and build scalable SaaS products, data-driven systems, and automation pipelines focused on performance, reliability, and business outcomes.
+</p>
 
-Developer with **2 years of professional experience**, focused on building data-driven applications, machine learning solutions, and scalable APIs.  
-Combining analytical thinking with strong back-end engineering, I work to deliver efficient, production-ready systems.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=pedromotta&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
+</p>
 
 ---
 
-## Technical Overview
+## Core Technologies
 
-**Languages:** Python · Java · Node.js  
-**Expertise:** Data Analysis · Machine Learning · API Development  
-**Databases:** MySQL · PostgreSQL · SQL Server · Oracle  
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Python" height="42"/> &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" height="42"/> &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" height="42"/>
+</p>
+
+<p align="center">
+  Python · Java · Next.js
+</p>
 
 ---
 
-## Frameworks & Technologies
+## Professional Summary
+
+Software engineer with **2 years of professional experience**, specializing in **modern web platforms**, **data engineering**, and **machine learning integration**.
+
+My work focuses on transforming complex requirements into **scalable, production-ready systems**, combining strong backend foundations with modern frontend architectures.  
+I prioritize clean design, automation, and maintainability, always aligning technology with business goals.
+
+---
+
+## Technical Stack
+
+### Product & Web Engineering
+- Full-stack development with **Next.js**
+- Component-driven UI with **shadcn/ui**
+- Schema validation and type safety using **Zod**
+- API-first architecture and scalable system design
+
+### Backend & Data
+- Django and Flask for API development
+- Relational database design and optimization
+- Real-time and serverless backends with **Supabase**
+
+### Data & Machine Learning
+- Data analysis with Pandas and NumPy
+- Machine learning model training and evaluation
+- Production integration using Scikit-learn, TensorFlow, and PyTorch
+
+---
+
+## Automation, CI/CD & Infrastructure
 
 <p align="left">
-  <img src="https://pandas.pydata.org/static/img/pandas_white.svg" alt="Pandas" height="30"/> &nbsp;
-  <img src="https://numpy.org/images/logo.svg" alt="NumPy" height="30"/> &nbsp;
-  <img src="https://scikit-learn.org/stable/_static/scikit-learn-logo-small.png" alt="Scikit-learn" height="30"/> &nbsp;
-  <img src="https://streamlit.io/images/brand/streamlit-logo-secondary-colormark-darktext.svg" alt="Streamlit" height="30"/> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="Django" height="30"/> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" height="30"/>
+  <img src="https://n8n.io/favicon.ico" alt="n8n" height="28"/> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" alt="GitLab" height="28"/> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" alt="Jenkins" height="28"/> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="Azure" height="28"/>
 </p>
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" height="30"/> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" height="30"/> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="Azure" height="30"/> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" alt="Apache" height="30"/>
-</p>
+- Workflow automation and orchestration using **n8n**
+- CI/CD pipelines with **GitLab** and **Jenkins**
+- Cloud deployments and integrations on Azure
 
 ---
 
 ## Professional Focus
 
-- Development of scalable APIs with Django, Flask, and Node.js  
-- Machine learning model training and evaluation using Scikit-learn, TensorFlow, and PyTorch  
-- Data manipulation and analysis with Pandas and NumPy  
-- Integration of analytical and predictive systems in production environments  
-- Database design and optimization (MySQL, PostgreSQL, SQL Server, Oracle)
+- Design and development of **CRMs, SaaS, and MicroSaaS products using Next.js**
+- End-to-end **ETL processes and data pipelines**
+- API development for scalable and distributed systems
+- Integration of machine learning models into production
+- Automation of business and operational workflows
+- Database modeling and performance optimization
+
+---
+
+## AI-Assisted Development
+
+<p align="center">
+  <img src="https://img.shields.io/badge/GitHub%20Copilot-Used%20Daily-181717?style=flat&logo=github" />
+  <img src="https://img.shields.io/badge/Claude-AI%20Reasoning-000000?style=flat" />
+  <img src="https://img.shields.io/badge/Cursor-Accelerated%20Development-4B6BFB?style=flat" />
+</p>
+
+I leverage AI tools to accelerate development, improve code quality, and support architectural decisions — without compromising clarity or engineering standards.
+
+---
+
+## GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=pedromotta&show_icons=true&hide_title=true&hide_border=true&theme=transparent" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pedromotta&hide_border=true&theme=transparent" />
+</p>
 
 ---
 
 ## Contact
 
-- **Email:** [techpedromotta@gmail.com](mailto:techpedromotta@gmail.com)  
-- **LinkedIn:** [https://www.linkedin.com/in/pedro-motta-6481b4245?utm_source=share_via&utm_content=profile&utm_medium=pp_ios)  
-- **Instagram:** [instagram.com/pmm.dev](https://www.instagram.com/pmm.dev/)
+- **Email:** techpedromotta@gmail.com  
+- **LinkedIn:** https://www.linkedin.com/in/pedro-motta-6481b4245  
+- **Instagram:** https://www.instagram.com/pmm.dev/
 
 ---
-https://www.linkedin.com/in/pedro-motta-6481b4245?utm_source=share_via&utm_content=profile&utm_medium=pp_ios
+
